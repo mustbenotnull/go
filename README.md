@@ -16,14 +16,12 @@ If that sent you here looking for a download, I decided not to put my EXEs up on
 
 ## How I See AI These Days
 
-By the time I sit down to build something, I’ve usually played through the details in my head. AI hands me something that looks right and I catch myself thinking, “Nice, it thought of all that too.” No, it fucking didn’t. Give it room to take a shortcut and it’ll usually find one. The problem is that the shortcut can look exactly like a finished job until I try to use it.
+AI can get me from an idea to something I can actually use a hell of a lot faster. That's why I keep coming back. But by the time I sit down to build something, I've usually played through the details in my head. When AI hands me a version that looks right, it's easy to assume it thought through those details too. Sometimes it did. Sometimes the little bastard found the shortest path to a screen that looked finished. I usually find out which one I got when I try to use it.
 
-I’m learning how to pin it down. We agree on what we’re building, what stays untouched, and how we’ll know the thing actually works. Then I ask it to run through that last part before it tells me it’s done. I still think AI is brilliant. It takes a lot of the grunt work out of building things on my own. I just don’t let a convincing answer do the job of a test anymore.
+I'm getting better at pinning it down. We agree on what we're making, what stays untouched, and what I'd have to see before I'd call it done. Then I ask it to actually try the damn thing. The tricky part is knowing what to ask it to try. I learned that from writing software, shipping it, and taking the calls when it broke. When a customer says, "It only happens at the end of the month," I know that's the part to pay attention to.
 
-What gives those of us who’ve been doing this a while an edge is knowing the work end to end. We made the design decisions, wrote the code, deployed it, and took the calls when it broke. We know which assumptions the system depends on, which failures won’t show up in a test, and which ones will make a customer pick up the phone. When someone says, “It only happens at the end of the month,” we know why that detail matters.
+That's the experience I bring to working with AI. It can write a whole chunk of an app before someone new has ever had to fix one like it. The code can look tidy, pass the tests it was given, and still be a pile of shit when somebody uses it for real. Spotting the problem is one thing. Knowing what should be there instead is where the years count.
 
-If AI writes most of the code before you’ve had to build and support a system yourself, you can ship something without knowing what makes it hold up. The code can look tidy, pass its tests, and still be a pile of shit. Spotting that is one thing. Knowing what should be there instead is where the years count.
-
-And that’s the shitty part that’s becoming the new normal: shipping code nobody understands well enough to fix when it breaks. I use AI myself, and I’m not going back. But until we’re all writing equally shitty code, the old hands still rock. :)
+And that's the shitty part that's becoming the new normal: shipping code nobody understands well enough to fix when it breaks. I use AI myself, and I'm not going back. But until we're all writing equally shitty code, the old hands still rock. :)
 
 This page might fill up with apps pretty damn fast. Or I might lose interest in updating it and leave it exactly like this. Beats me. The pile of stuff I’m building, though? I don’t see myself getting to the bottom of it anytime soon.
