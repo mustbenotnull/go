@@ -1,4 +1,4 @@
-# [MBNN OS: Just a Page I Figured I Should Have](https://mustbenotnull.github.io/go/)
+# [MBNN WEB: Just a Page I Figured I Should Have](https://mustbenotnull.github.io/go/)
 
 I’m MBNN. Real name? I keep that for real life. For the internet and all that shit, MBNN’ll do. AI threw that one at me and said it fit. I went, “Yeah, it really must not be null.” :)
 
