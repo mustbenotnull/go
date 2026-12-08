@@ -25,3 +25,8 @@ That's the experience I bring to working with AI. It can write a whole chunk of 
 And that's the shitty part that's becoming the new normal: shipping code nobody understands well enough to fix when it breaks. I use AI myself, and I'm not going back. But until we're all writing equally shitty code, the old hands still rock. :)
 
 This page might fill up with apps pretty damn fast. Or I might lose interest in updating it and leave it exactly like this. Beats me. The pile of stuff I’m building, though? I don’t see myself getting to the bottom of it anytime soon.
+
+## Apps
+
+- [RustyTalks](https://github.com/mustbenotnull/RustyTalks)
+- [RustyNotes](https://github.com/mustbenotnull/RustyNotes)
