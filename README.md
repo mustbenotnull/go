@@ -30,3 +30,6 @@ This page might fill up with apps pretty damn fast. Or I might lose interest in 
 
 - [RustyTalks](https://github.com/mustbenotnull/RustyTalks)
 - [RustyNotes](https://github.com/mustbenotnull/RustyNotes)
+- [Broovser](https://github.com/mustbenotnull/Broovser)
+- [Release Pulse](https://github.com/mustbenotnull/ReleasePulse)
+- [RD Manager](https://github.com/mustbenotnull/RDManager)
