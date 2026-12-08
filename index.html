@@ -50,7 +50,8 @@
     function showPreparing(){bootStatus.textContent="Preparing workspace…";errorBox.classList.remove("visible");retry.classList.remove("visible");status.classList.remove("hidden");}
     function showError(){bootStatus.textContent="Workspace unavailable.";errorBox.textContent="Could not connect to the current endpoint.";errorBox.classList.add("visible");retry.classList.add("visible");status.classList.remove("hidden");frame.classList.remove("ready");}
     function clearLoadTimer(){if(loadTimer!==null){clearTimeout(loadTimer);loadTimer=null;}}
-    function setFrame(endpoint,force=false){if(!force&&endpoint===currentURL)return;currentURL=endpoint;loading=true;clearLoadTimer();showPreparing();frame.classList.remove("ready");frame.src=endpoint;loadTimer=setTimeout(()=>{if(loading){loading=false;showError();}},LOAD_TIMEOUT_MS);}
+    function frameURL(endpoint){const url=new URL(endpoint);url.searchParams.set("mbnn_load",String(Date.now()));return url.toString();}
+    function setFrame(endpoint,force=false){if(!force&&endpoint===currentURL)return;currentURL=endpoint;loading=true;clearLoadTimer();showPreparing();frame.classList.remove("ready");frame.src=frameURL(endpoint);loadTimer=setTimeout(()=>{if(loading){loading=false;showError();}},LOAD_TIMEOUT_MS);}
     async function refreshEndpoint(force=false){const id=++requestId;try{const endpoint=await readEndpoint();if(id!==requestId)return;setFrame(endpoint,force);}catch(err){console.error("[mbnnOS locator]",err);if(id!==requestId)return;if(!frame.classList.contains("ready"))showError();}}
     frame.addEventListener("load",()=>{if(!currentURL||!loading)return;loading=false;clearLoadTimer();frame.classList.add("ready");status.classList.add("hidden");});
     retry.addEventListener("click",()=>{showPreparing();if(bootFinished)refreshEndpoint(true);});
